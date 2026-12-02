@@ -8,17 +8,15 @@ The approach allows developers to visually compare actual values against a targe
 
 ## Features
 
-- **Benchmark Line Visualization** - Demonstrates how to add a benchmark or target reference line to a chart for performance comparison.
-- **Chart Annotation Support** - Uses chart annotations to display custom benchmark indicators at specific values.
-- **Performance Comparison** - Enables users to compare actual data values against predefined goals, targets, or thresholds.
-- **Customizable Benchmark Values** - Allows benchmark positions to be configured dynamically based on application requirements.
-- **Enhanced Data Analysis** - Improves chart readability by highlighting key reference points within the data.
-- **Data-Driven Insights** - Helps users quickly identify whether data points meet, exceed, or fall below target values.
-- **Interactive Chart Experience** - Combines benchmark indicators with chart features such as tooltips, legends, and axis configurations.
-- **Flexible Chart Configuration** - Demonstrates how to integrate custom visual elements without affecting the underlying data series.
-- **Syncfusion Chart Integration** - Showcases the customization capabilities of the Syncfusion Blazor Chart component.
-- **Business Reporting Scenario** - Provides a practical solution for displaying KPIs, sales targets, revenue goals, quality metrics, and performance thresholds.
-
+- **Benchmark line visualization** - Demonstrates how to add a benchmark or target reference line to a chart for performance comparison.
+- **Chart annotation support** - Uses chart annotations to display custom benchmark indicators at specific values.
+- **Performance comparison** - Enables users to compare actual data values against predefined goals, targets, or thresholds.
+- **Customizable benchmark values** - Allows benchmark positions to be configured dynamically based on application requirements.
+- **Enhanced data analysis** - Improves chart readability by highlighting key reference points within the data.
+- **Data-driven insights** - Helps users quickly identify whether data points meet, exceed, or fall below target values.
+- **Interactive Chart experience** - Combines benchmark indicators with chart features such as tooltips, legends, and axis configurations.
+- **Flexible Chart configuration** - Demonstrates how to integrate custom visual elements without affecting the underlying data series.
+- **Syncfusion Chart integration** - Showcases the customization capabilities of the Syncfusion Blazor Chart component.
 
 ## Prerequisites
 
