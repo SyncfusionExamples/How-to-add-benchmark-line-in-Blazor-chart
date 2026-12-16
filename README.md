@@ -1,19 +1,66 @@
-# How-to-add-benchmark-line-in-Blazor-chart
+# How to add a benchmark line in Blazor Chart
 
-This article explains how to add a benchmark line in Blazor Chart Component.
+## Overview
 
-**Creating benchmark line in Blazor chart**
+This sample demonstrates how to add a benchmark line to a Syncfusion [Blazor Charts](https://www.syncfusion.com/blazor-components/blazor-charts) component by using the `ChartAnnotations` collection. The chart displays country medal data as a column series and overlays a benchmark indicator using annotation content rendered within the chart area.
 
-The benchmark line can be achieved in the [Blazor Chart](https://www.syncfusion.com/blazor-components/blazor-charts) component by using [ChartAnnotations](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.ChartAnnotations.html). Annotations are texts, shapes, or images that are used to highlight a specific region on interest in chart.
+The approach allows developers to visually compare actual values against a target threshold without modifying the underlying data series. By combining [`ChartAnnotation`](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.ChartAnnotation.html) and [`ContentTemplate`](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.ChartAnnotation.html#Syncfusion_Blazor_Charts_ChartAnnotation_ContentTemplate), custom HTML content can be positioned precisely within the chart.
 
-The [ChartAnnotations](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.ChartAnnotations.html) property allows to add annotations to the chart.  Using [ContentTemplate](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.ChartAnnotation.html#Syncfusion_Blazor_Charts_ChartAnnotation_ContentTemplate) property, we can insert any html element that needs to be displayed in the chart area. 
+## Features
+
+- **Benchmark line visualization** - Demonstrates how to add a benchmark or target reference line to a chart for performance comparison.
+- **Chart annotation support** - Uses chart annotations to display custom benchmark indicators at specific values.
+- **Performance comparison** - Enables users to compare actual data values against predefined goals, targets, or thresholds.
+- **Customizable benchmark values** - Allows benchmark positions to be configured dynamically based on application requirements.
+- **Enhanced data analysis** - Improves chart readability by highlighting key reference points within the data.
+- **Data-driven insights** - Helps users quickly identify whether data points meet, exceed, or fall below target values.
+- **Interactive Chart experience** - Combines benchmark indicators with chart features such as tooltips, legends, and axis configurations.
+- **Flexible Chart configuration** - Demonstrates how to integrate custom visual elements without affecting the underlying data series.
+- **Syncfusion Chart integration** - Showcases the customization capabilities of the Syncfusion Blazor Chart component.
+
+## Prerequisites
+
+* [.NET SDK 10.0](https://dotnet.microsoft.com/en-us/download/dotnet/10.0) or later
+* [Visual Studio 2026](https://visualstudio.microsoft.com/downloads/) or [Visual Studio Code](https://code.visualstudio.com/)
+
+## How to run the project
+
+**Visual Studio 2026**:
+
+* Checkout this project to a location in your disk.
+* Open the project (`Benchmark.csproj`) file.
+* Restore the NuGet packages.
+* Run the project.
+
+**Visual Studio Code**:
+
+* Clone or download this repository.
+* Open the repository folder in Visual Studio Code.
+* Open the integrated terminal.
+* Ensure that you are in the repository root directory where the `Benchmark.csproj` file is located.
+* Restore the project dependencies:
+
+```bash
+dotnet restore
+```
+
+* Run the application:
+
+```bash
+dotnet run
+```
+
+Open the URL displayed in the terminal after the application starts.
+
+## Code examples
 
 The below code example illustrates this.
 
-**Index.razor**
+**Home.razor**
 
 ```cshtml
 
+@rendermode InteractiveServer
 @using Syncfusion.Blazor.Charts
 
 <SfChart Title="Olympic Medals">
@@ -29,7 +76,7 @@ The below code example illustrates this.
         </ChartAnnotation>   
         <ChartAnnotation X="@Country" Y="65" Region="Regions.Series" CoordinateUnits="Units.Point">
             <ContentTemplate  >
-                <div style="font-size:90%; opacity:1; color:blue;position: absolute; top: 30px; left:-418px;">Benchmark</div>                
+                <div style="font-size:90%; opacity:1; color:blue;position: absolute; top: 30px; left:-550px;">Benchmark</div>                
             </ContentTemplate>            
         </ChartAnnotation>
     </ChartAnnotations>
@@ -70,12 +117,6 @@ The following screenshot illustrates the output of the above code snippet.
 
  ![](/benchmark.png)
 
-**Conclusion**
+## References
 
-I hope you enjoyed learning how to add benchmark line in Blazor Chart Component.
-
-You can refer to our [Blazor Chart feature tour](https://www.syncfusion.com/blazor-components/blazor-charts) page to know about its other groundbreaking feature representations and [documentation](https://blazor.syncfusion.com/documentation/chart/getting-started), and how to quickly get started for configuration specifications. You can also explore our [Blazor Chart example](https://blazor.syncfusion.com/demos/chart/line?theme=bootstrap5) to understand how to create and manipulate data.
-
-For current customers, you can check out our components from the [License and Downloads](https://www.syncfusion.com/sales/teamlicense) page. If you are new to Syncfusion, you can try our 30-day [free trial](https://www.syncfusion.com/downloads/blazor) to check out our other controls.
-
-If you have any queries or require clarifications, please let us know in the comments section below. You can also contact us through our [support forums](https://www.syncfusion.com/forums), [support portal](https://support.syncfusion.com/create), or [feedback portal](https://www.syncfusion.com/feedback/blazor-components?control=charts). We are always happy to assist you!
+* **Documentation**: https://help.syncfusion.com/chart-sdk/blazor/charts/getting-started
